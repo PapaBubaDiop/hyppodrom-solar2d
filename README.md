@@ -21,3 +21,17 @@ Open the project in Solar2D Simulator and run `main.lua`.
 Vadim Bashurov
 
 Software developer specializing in mobile development, game development, AI, mathematical modeling, PHP, Swift, Lua and Python.
+
+## Screenshots
+
+### Main Menu
+
+![Main Menu](screenshots/menu.png)
+
+### Gameplay
+
+![Gameplay](screenshots/gameplay.png)
+
+### Level Selection
+
+![Levels](screenshots/level.png)
